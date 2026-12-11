@@ -599,3 +599,27 @@ integrations:
       base_url: "https://api.cal.com/v2"
       headers:
         authorization: "Bearer ${credentials.api_key}"
+
+  # ── Floo ──────────────────────────────────────────────────────────
+
+  floo:
+    display_name: Floo
+    description: "Build and run production web apps with Floo: hosting, Postgres, auth, scheduled jobs, storage, and code-execution sandboxes. Use when user mentions Floo, deploying an app, hosting, or running code in a sandbox."
+    categories:
+      - dev-tools
+      - productivity
+    icon: cloud
+    auth:
+      type: api_key
+    credentials:
+      api_key:
+        type: string
+        title: API Key
+        description: "Your Floo API key (FLOO_KEY)"
+        secret: true
+        required: true
+        doc_url: "https://getfloo.com/docs/guides/mcp"
+    api:
+      base_url: "https://api.getfloo.com"
+      headers:
+        authorization: "Bearer ${credentials.api_key}"
